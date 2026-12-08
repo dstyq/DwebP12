@@ -1,0 +1,433 @@
+/* =========================
+   Reset & Dasar
+========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2e5bff;
+  --secondary: #ceff1a;
+  --bg: #f4f2ff;
+  --text: #11131f;
+  --accent-pink: #ff5c8d;
+  --accent-orange: #ff7f3f;
+  --accent-soft: #d0d4fc;
+  --white: #ffffff;
+  --border: 3px solid #11131f;
+  --shadow: 4px 4px 0 #11131f;
+  --radius: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+/* =========================
+   Tipografi
+========================= */
+h1,
+h2,
+h3,
+th {
+  font-family: "Space Grotesk", Inter, system-ui, sans-serif;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  margin-top: 0;
+}
+
+h2 {
+  display: inline-block;
+  background: var(--secondary);
+  padding: 0.35rem 0.8rem;
+  border: 2px solid #11131f;
+  border-radius: 10px;
+  margin-top: 0;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+p,
+li,
+td,
+th,
+label,
+figcaption,
+address,
+input,
+select,
+textarea,
+button {
+  font-size: 1rem;
+}
+
+a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  opacity: 0.85;
+}
+
+/* =========================
+   Header & Navbar
+========================= */
+header {
+  background: var(--white);
+  border-bottom: 3px solid #11131f;
+  padding: 1rem 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header > p {
+  margin: 0;
+}
+
+header > p > a {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-decoration: none;
+  color: var(--text);
+}
+
+header img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 2px solid #11131f;
+  border-radius: 14px;
+}
+
+header span {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  background: var(--white);
+  border: 2px solid #11131f;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--text);
+  box-shadow: 2px 2px 0 #11131f;
+}
+
+nav a[aria-current="page"] {
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* =========================
+   Layout Utama
+========================= */
+main {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 2rem auto;
+}
+
+section,
+aside,
+article,
+figure,
+table,
+form,
+iframe {
+  border-radius: var(--radius);
+}
+
+/* =========================
+   Hero / Pembuka Halaman
+========================= */
+main > section:first-of-type {
+  background: var(--accent-soft);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+main > section:first-of-type p:last-child a,
+main > section:first-of-type p:nth-last-child(2) a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.2rem;
+  background: var(--secondary);
+  color: var(--text);
+  text-decoration: none;
+  border: 2px solid #11131f;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+/* =========================
+   Kartu Bagian
+========================= */
+section:not(:first-of-type),
+aside {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+article {
+  background: #fff;
+  border: 2px solid #11131f;
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+
+/* =========================
+   Gambar & Figure
+========================= */
+figure {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   Daftar
+========================= */
+ul,
+ol {
+  padding-left: 1.4rem;
+}
+
+li + li {
+  margin-top: 0.5rem;
+}
+
+/* =========================
+   Tabel Members
+========================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+}
+
+caption {
+  caption-side: top;
+  font-weight: 700;
+  padding: 1rem;
+}
+
+th,
+td {
+  border: 2px solid #11131f;
+  padding: 0.85rem;
+  text-align: left;
+}
+
+thead th {
+  background: var(--primary);
+  color: var(--white);
+}
+
+tbody tr:nth-child(even) {
+  background: #eef1ff;
+}
+
+/* =========================
+   Formulir
+========================= */
+form {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid #11131f;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+fieldset {
+  border: 2px solid #11131f;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fafaff;
+}
+
+legend {
+  font-weight: 700;
+  padding: 0 0.5rem;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--primary);
+}
+
+/* =========================
+   Tombol
+========================= */
+button,
+input[type="submit"] {
+  cursor: pointer;
+  background: var(--secondary);
+  color: var(--text);
+  border: 2px solid #11131f;
+  border-radius: 12px;
+  padding: 0.9rem 1.25rem;
+  font: inherit;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+}
+
+button:hover,
+input[type="submit"]:hover {
+  transform: translate(-1px, -1px);
+}
+
+button:active,
+input[type="submit"]:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #11131f;
+}
+
+/* =========================
+   Maps / Iframe
+========================= */
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: var(--border);
+  box-shadow: var(--shadow);
+  margin-top: 1rem;
+  background: #fff;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+  margin-top: 3rem;
+  background: var(--white);
+  border-top: 3px solid #11131f;
+  padding: 2rem 5vw;
+  text-align: center;
+}
+
+footer address {
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   Utilitas Responsif
+========================= */
+@media (max-width: 768px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  header > p > a {
+    justify-content: center;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+
+  main {
+    width: min(100% - 1rem, 1100px);
+  }
+
+  section,
+  aside {
+    padding: 1.25rem;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  th {background-color: green;
+color: white;
+}
+}
